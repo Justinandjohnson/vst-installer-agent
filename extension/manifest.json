@@ -1,0 +1,14 @@
+{
+  "name": "VST Installer Agent",
+  "version": "1.0.0",
+  "description": "Automatically installs VST plugins on Windows — discovers your system paths, reads READMEs, runs installers, and verifies results.",
+  "server": {
+    "type": "stdio",
+    "command": "python",
+    "args": ["${extensionDir}/mcp-server/server.py"]
+  },
+  "requirements": {
+    "platform": ["win32"],
+    "python": ">=3.11"
+  }
+}

@@ -1,0 +1,14 @@
+[project]
+name = "vst-installer-adk"
+version = "1.0.0"
+description = "VST plugin installer and library manager powered by Google ADK + OpenRouter"
+requires-python = ">=3.11"
+dependencies = [
+    "google-adk>=1.0.0",
+    "litellm>=1.40.0",
+    "python-dotenv>=1.0.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
